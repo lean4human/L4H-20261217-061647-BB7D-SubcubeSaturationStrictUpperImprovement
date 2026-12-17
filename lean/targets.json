@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB7D-SubcubeSaturationStrictUpperImprovement",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "26b35ca59af144f049d361754977e1a043aa07f726d893a756a40c933fc173fc",
+      "source": {
+        "revision": "52989d1c8f221cd8239a7d4afc5d45251aadce83",
+        "path": "README.md",
+        "sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60",
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Problem, improving the upper bound",
+        "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the upper bound. The problem leaves the size of the improvement open."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, some saturated graph has at most $(72m^2-\\delta)2^d$ edges?",
+          "title": "Can the leading coefficient in the upper bound for subcube saturation be improved?",
+          "value": "Allow any positive saving in the leading coefficient for each fixed forbidden dimension. The witnessing graph may vary with the host dimension."
+        },
+        "zh": {
+          "statement": "对每个固定的 $m\\ge 2$，是否都存在实数 $\\delta>0$ 和自然数 $D$，使得对所有 $d\\ge D$，都存在一个饱和图，其边数至多为 $(72m^2-\\delta)2^d$？",
+          "title": "子立方体饱和数的上界能否改进主项系数？",
+          "value": "对每个固定的禁用维数，主项系数减少任意正常数即可。给出上界的图可随宿主维数变化。"
+        }
+      }
+    }
+  }
 }
