@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "26b35ca59af144f049d361754977e1a043aa07f726d893a756a40c933fc173fc",
-      "source": {
-        "revision": "52989d1c8f221cd8239a7d4afc5d45251aadce83",
-        "path": "README.md",
-        "sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60",
-        "authors": [
-          "Natasha Morrison",
-          "Jonathan A. Noel",
-          "Alex Scott"
-        ],
-        "locator": "Open Problem Garden, node 60002, Problem, improving the upper bound",
-        "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the upper bound. The problem leaves the size of the improvement open."
-      },
       "reading": {
         "en": {
           "statement": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, some saturated graph has at most $(72m^2-\\delta)2^d$ edges?",
@@ -37,7 +23,45 @@
           "title": "子立方体饱和数的上界能否改进主项系数？",
           "value": "对每个固定的禁用维数，主项系数减少任意正常数即可。给出上界的图可随宿主维数变化。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At equal dimensions deleting one edge suffices and two missing edges cannot work. Eventual bounds may start beyond that dimension.",
+        "correspondence": {
+          "conclusion": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, some saturated graph has at most $(72m^2-\\delta)2^d$ edges?",
+          "correspondence": "The published coefficient is seventy-two times the square of the forbidden dimension. Existence of a saturated graph gives an upper bound on the minimum. Any strictly smaller leading coefficient works by taking half the difference as the gap and absorbing the vanishing error in the other half. Conversely a positive gap gives such a coefficient directly.",
+          "definitions": "Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all edge sets of copies of $Q_m$ in $Q_d$ as $\\mathcal C$. A copy is an injective map of vertices that preserves edges.",
+          "reviewer": "site-review-thKSroFD1M92yuN1CU1s0RKJqahVfOH5hDLKR6zjHX4",
+          "scope": "The two adjacent asymptotic bounds specify leading coefficients after division by the vertex count. We read improvement at this scale. The gap and the threshold may depend on the fixed forbidden dimension. The two questions choose them independently. A gain that vanishes after normalization or applies only along a subsequence does not give this strict improvement.",
+          "source_statement": "Improve the upper and lower bounds on $ \\text{sat}(Q_d,Q_m) $ for fixed $ m $ and large $ d $."
+        },
+        "dependencies": "Finite sets, cardinality, real arithmetic and order.",
+        "domains": "Finite binary cubes and all injective copies of the smaller cube. The smaller dimension is at least two.",
+        "evidence": {
+          "audit_sha256": "e0e63e28ce21d02c026d2f14086ecc35e948d2f1da39a282f9e12491d8ade387",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3690c2a5c9c67476ff36cb286556e580e872c30086b964d24124a2f3384b25a1"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-52989d1c8f221cd8239a7d4afc5d45251aadce83",
+        "reviewer": "site-review-thKSroFD1M92yuN1CU1s0RKJqahVfOH5hDLKR6zjHX4",
+        "source_sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60",
+        "target_digest": "26b35ca59af144f049d361754977e1a043aa07f726d893a756a40c933fc173fc"
+      },
+      "source": {
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Problem, improving the upper bound",
+        "path": "README.md",
+        "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the upper bound. The problem leaves the size of the improvement open.",
+        "revision": "52989d1c8f221cd8239a7d4afc5d45251aadce83",
+        "sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60"
+      },
+      "state": "ready",
+      "target_digest": "26b35ca59af144f049d361754977e1a043aa07f726d893a756a40c933fc173fc"
     }
   }
 }
