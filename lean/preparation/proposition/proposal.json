@@ -1,0 +1,95 @@
+{
+  "clauses": [
+    {
+      "excerpt": "fixed",
+      "id": "fixed",
+      "lean_fragment": "∀ m : ℕ, 2 ≤ m →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Improve",
+      "id": "gap",
+      "lean_fragment": "∃ δ : ℝ, 0 < δ ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "large",
+      "id": "tail",
+      "lean_fragment": "∃ D : ℕ, ∀ d : ℕ, D ≤ d →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "upper",
+      "id": "upper",
+      "lean_fragment": "∃ F, sat600 (cube600 d) (subs600 d m) F ∧\n      (F.card : ℝ) ≤ (72 * (m : ℝ)^2 - δ) * 2^d",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-52989d1c8f221cd8239a7d4afc5d45251aadce83",
+  "reading": {
+    "en": {
+      "contribution": "Allow any positive saving in the leading coefficient for each fixed forbidden dimension. The witnessing graph may vary with the host dimension.",
+      "credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the upper bound. The problem leaves the size of the improvement open.",
+      "motivation": "The old upper bound allows a vanishing relative error. A fixed saving lowers the limit superior of the minimum edge count per vertex.",
+      "statement": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, some saturated graph has at most $(72m^2-\\delta)2^d$ edges?",
+      "title": "Can the leading coefficient in the upper bound for subcube saturation be improved?"
+    },
+    "zh": {
+      "contribution": "对每个固定的禁用维数，主项系数减少任意正常数即可。给出上界的图可随宿主维数变化。",
+      "credit": "Jon Noel 在 Open Problem Garden 发布此问。原页将上界归于 Morrison、Noel 和 Scott，未指定改进幅度。",
+      "motivation": "原上界允许趋于零的相对误差。固定的正改进能降低每个顶点所分摊最少边数的上极限估计。",
+      "statement": "对每个固定的 $m\\ge 2$，是否都存在实数 $\\delta>0$ 和自然数 $D$，使得对所有 $d\\ge D$，都存在一个饱和图，其边数至多为 $(72m^2-\\delta)2^d$？",
+      "title": "子立方体饱和数的上界能否改进主项系数？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-061647-BB7D-SubcubeSaturationStrictUpperImprovement",
+  "review_scope": {
+    "boundary_cases": "At equal dimensions deleting one edge suffices and two missing edges cannot work. Eventual bounds may start beyond that dimension.",
+    "correspondence": {
+      "conclusion": "For every fixed $m\\ge 2$, do there exist a real $\\delta>0$ and a natural number $D$ such that for every $d\\ge D$, some saturated graph has at most $(72m^2-\\delta)2^d$ edges?",
+      "correspondence": "The published coefficient is seventy-two times the square of the forbidden dimension. Existence of a saturated graph gives an upper bound on the minimum. Any strictly smaller leading coefficient works by taking half the difference as the gap and absorbing the vanishing error in the other half. Conversely a positive gap gives such a coefficient directly.",
+      "definitions": "Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+      "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all edge sets of copies of $Q_m$ in $Q_d$ as $\\mathcal C$. A copy is an injective map of vertices that preserves edges.",
+      "reviewer": "site-review-thKSroFD1M92yuN1CU1s0RKJqahVfOH5hDLKR6zjHX4",
+      "scope": "The two adjacent asymptotic bounds specify leading coefficients after division by the vertex count. We read improvement at this scale. The gap and the threshold may depend on the fixed forbidden dimension. The two questions choose them independently. A gain that vanishes after normalization or applies only along a subsequence does not give this strict improvement.",
+      "source_statement": "Improve the upper and lower bounds on $ \\text{sat}(Q_d,Q_m) $ for fixed $ m $ and large $ d $."
+    },
+    "dependencies": "Finite sets, cardinality, real arithmetic and order.",
+    "domains": "Finite binary cubes and all injective copies of the smaller cube. The smaller dimension is at least two.",
+    "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+    "preparer": "site-publication-52989d1c8f221cd8239a7d4afc5d45251aadce83",
+    "reviewer": "site-review-thKSroFD1M92yuN1CU1s0RKJqahVfOH5hDLKR6zjHX4",
+    "source_sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60",
+    "target_digest": "26b35ca59af144f049d361754977e1a043aa07f726d893a756a40c933fc173fc"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Natasha Morrison",
+      "Jonathan A. Noel",
+      "Alex Scott"
+    ],
+    "locator": "Open Problem Garden, node 60002, Problem, improving the upper bound",
+    "path": "README.md",
+    "prior_credit": "Jon Noel posted the question in Open Problem Garden. The discussion credits Morrison, Noel and Scott with the upper bound. The problem leaves the size of the improvement open.",
+    "revision": "52989d1c8f221cd8239a7d4afc5d45251aadce83",
+    "sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60"
+  },
+  "source_digest": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60",
+  "sources": {
+    "README.md": {
+      "sha256": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.Data.Finset.Union\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Nat.Choose.Basic\n\nabbrev V600 (d : ℕ) := Fin d → Bool\nabbrev G600 (d : ℕ) := Finset (Finset (V600 d))\n\ndef cube600 (d : ℕ) : G600 d :=\n  Finset.univ.biUnion fun u : V600 d =>\n    (Finset.univ.filter fun v : V600 d =>\n      (Finset.univ.filter fun i => u i ≠ v i).card = 1).image fun v => {u,v}\n\ndef sat600 {α : Type} [DecidableEq α] (E : Finset α)\n    (C : Finset (Finset α)) (F : Finset α) : Prop :=\n  F ⊆ E ∧ (∀ c ∈ C, ¬ c ⊆ F) ∧\n    ∀ e ∈ E, e ∉ F → ∃ c ∈ C, c ⊆ insert e F\n\ndef exact600 {α : Type} [DecidableEq α] (E : Finset α)\n    (C : Finset (Finset α)) (r : ℕ) : Prop :=\n  (∃ F, sat600 E C F ∧ F.card = r) ∧ ∀ F, sat600 E C F → r ≤ F.card\n\ndef copy600 {m d : ℕ} (f : V600 m → V600 d) : G600 d :=\n  (cube600 m).image fun e => e.image f\n\ndef subs600 (d m : ℕ) : Finset (G600 d) :=\n  (Finset.univ.filter fun f : V600 m → V600 d =>\n    (∀ i j, f i = f j → i = j) ∧ copy600 f ⊆ cube600 d).image copy600\n\ndef wishpool_target_prop : Prop :=\n  ∀ m : ℕ, 2 ≤ m → ∃ δ : ℝ, 0 < δ ∧ ∃ D : ℕ, ∀ d : ℕ, D ≤ d →\n    ∃ F, sat600 (cube600 d) (subs600 d m) F ∧\n      (F.card : ℝ) ≤ (72 * (m : ℝ)^2 - δ) * 2^d",
+    "state": "preparing",
+    "target_digest": "26b35ca59af144f049d361754977e1a043aa07f726d893a756a40c933fc173fc"
+  },
+  "target_id": "proposition"
+}
