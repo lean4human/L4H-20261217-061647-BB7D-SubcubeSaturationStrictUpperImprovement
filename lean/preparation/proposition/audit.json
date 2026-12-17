@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "维数二时禁图为四圈，恰有四个不同的顶点。",
+      "clause": "fixed",
+      "conclusion": "范围包括每个固定维数，不将禁图维数随宿主增长。",
+      "definitions": "该维数给出二的相应次幂个词组成的禁图顶点集。",
+      "dependencies": "尾部起点可增大至禁图维数，故小维数不影响结论。",
+      "hypotheses": "下界为二排除禁图本身只是一条边的退化情形。",
+      "nonvacuity": "对任意固定值都有无穷多个不小于它的宿主维数。",
+      "quantifiers": "先任取一个至少为二的禁图维数，再决定后续常数。",
+      "scope_and_credit": "与原文固定禁图维数再令宿主增长的范围相同。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零值会抹去改进，更大至超过旧系数则右侧为负。",
+      "clause": "gap",
+      "conclusion": "规范化上极限因而严格小于旧主项系数。",
+      "definitions": "在原有七十二倍维数平方的系数内直接减去所选实数。",
+      "dependencies": "若上极限有严格差距，取差距一半即可得到统一尾界。",
+      "hypotheses": "必须严格大于零，且独立于其后变化的宿主维数。",
+      "nonvacuity": "对禁图维数二，四圈的每顶点十条边上界已提供正差。",
+      "quantifiers": "每个禁图维数分别允许存在一个正的实数改进量。",
+      "scope_and_credit": "原题未限定改进幅度，投稿明确给出主项改进版本。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "可把阈值增至禁图维数，从而所有宿主都有禁图。",
+      "clause": "tail",
+      "conclusion": "结论覆盖一整个无限尾部，只有稀疏子列不能满足。",
+      "definitions": "宿主维数取自然数，阈值仅控制结论开始生效之处。",
+      "dependencies": "尾部量化对应上极限或下极限中的最终界。",
+      "hypotheses": "阈值可以依赖固定的禁图维数，不得随待检的维数改变。",
+      "nonvacuity": "任给起点都有更大的整数维数，无法通过空域成立。",
+      "quantifiers": "先选正改进量和阈值，再对超过阈值或等于阈值的每个维数判断。",
+      "scope_and_credit": "原页要求充分大维数，特殊维数构造不足以回答此问。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若新系数等于零则空图需已饱和，非平凡副本排除此例。",
+      "clause": "upper",
+      "conclusion": "见证保证最少边数不超过给定阈值，无需所有图都小。",
+      "definitions": "无禁图且任一缺边单独补入即出现禁用子立方体。",
+      "dependencies": "原论文备注只在一列维数上降低了系数，不能代替全称结论。",
+      "hypotheses": "上界比较的是见证图边数与新系数乘宿主顶点数。",
+      "nonvacuity": "任何维数都有极大无禁图边集，但其大小仍需独立控制。",
+      "quantifiers": "在每个尾部维数下存在一个可随维数改变的见证图。",
+      "scope_and_credit": "采用原页普通饱和，所引构造是旧基线而非全问题解答。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3690c2a5c9c67476ff36cb286556e580e872c30086b964d24124a2f3384b25a1",
+  "repository": "lean4human/L4H-20261217-061647-BB7D-SubcubeSaturationStrictUpperImprovement",
+  "reviewer_operation": "site-review-thKSroFD1M92yuN1CU1s0RKJqahVfOH5hDLKR6zjHX4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "页面要求改善上界且未指定幅度。此项明确选择对每个固定禁图维数节省某个正常数的主项系数，整个尾部有效。核对给出小边集的存在量词和实数差值。",
+  "source_digest": "92e80f3e9ef8d65096afc2a167df4bffe6c96a4b9e7737536ce10beda6068f60",
+  "target_id": "proposition"
+}
